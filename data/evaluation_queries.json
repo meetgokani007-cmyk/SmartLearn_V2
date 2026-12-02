@@ -1,0 +1,74 @@
+[
+  {
+    "query": "What does NLP allow computers to do with human language?",
+    "relevant_ids": [
+      "nlp-basics"
+    ]
+  },
+  {
+    "query": "How do I represent text using term frequency and inverse document frequency?",
+    "relevant_ids": [
+      "tfidf"
+    ]
+  },
+  {
+    "query": "How can I compare two text vectors?",
+    "relevant_ids": [
+      "cosine"
+    ]
+  },
+  {
+    "query": "What is a recommendation method based on item descriptions?",
+    "relevant_ids": [
+      "content-recommendation"
+    ]
+  },
+  {
+    "query": "Explain precision at five and recall at five for search results.",
+    "relevant_ids": [
+      "precision-recall"
+    ]
+  },
+  {
+    "query": "How do sentence embeddings help find similar meaning?",
+    "relevant_ids": [
+      "embeddings"
+    ]
+  },
+  {
+    "query": "What is FAISS used for in vector search?",
+    "relevant_ids": [
+      "faiss"
+    ]
+  },
+  {
+    "query": "How does retrieval augmented generation work?",
+    "relevant_ids": [
+      "rag"
+    ]
+  },
+  {
+    "query": "Why split long documents into smaller passages?",
+    "relevant_ids": [
+      "chunking"
+    ]
+  },
+  {
+    "query": "How do I run a Streamlit Python app?",
+    "relevant_ids": [
+      "streamlit"
+    ]
+  },
+  {
+    "query": "What does Docker package for an application?",
+    "relevant_ids": [
+      "docker"
+    ]
+  },
+  {
+    "query": "How do I write automated tests in Python with pytest?",
+    "relevant_ids": [
+      "testing"
+    ]
+  }
+]

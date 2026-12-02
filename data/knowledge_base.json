@@ -1,0 +1,692 @@
+[
+  {
+    "id": "nlp-basics",
+    "title": "Natural Language Processing",
+    "url": "https://www.ibm.com/think/topics/natural-language-processing",
+    "content": "Natural Language Processing, often called NLP, is a field of artificial intelligence that focuses on enabling computers to work with human language. NLP systems process and analyze text or speech for tasks such as classification, translation, information extraction and question answering. NLP applications can use rules, statistical methods or machine learning models. A system's performance depends on its data, task and evaluation method."
+  },
+  {
+    "id": "tfidf",
+    "title": "TF-IDF and Keyword Search",
+    "url": "https://scikit-learn.org/stable/modules/feature_extraction.html#text-feature-extraction",
+    "content": "TF-IDF stands for term frequency-inverse document frequency. It represents text using weights that reflect how often a term appears in a document and how common that term is across a collection of documents. A TF-IDF vectorizer learns a vocabulary and transforms documents into numerical feature vectors. TF-IDF is useful for keyword-oriented information retrieval. It does not understand meaning in the same way a language model or semantic embedding model does, so two passages that use different words for the same idea may receive a low similarity score."
+  },
+  {
+    "id": "cosine",
+    "title": "Cosine Similarity",
+    "url": "https://scikit-learn.org/stable/modules/metrics.html#cosine-similarity",
+    "content": "Cosine similarity measures the cosine of the angle between two non-zero vectors. It is commonly used to compare text vectors in information retrieval. A larger cosine similarity generally indicates that two vectors point in a more similar direction. Cosine similarity is a ranking signal, not a calibrated probability that a result is correct. Its usefulness should be checked using representative queries and relevance labels."
+  },
+  {
+    "id": "content-recommendation",
+    "title": "Content-Based Recommendation",
+    "url": "https://developers.google.com/machine-learning/recommendation/content-based/basics",
+    "content": "A content-based recommendation system recommends items that are similar to a user's stated interests or to items the user has liked. It uses item features such as descriptions, categories or topics. The system can compare a user profile or query with item feature vectors and rank items by similarity. Content-based methods do not require other users' ratings, but their recommendations depend on the quality and coverage of item metadata."
+  },
+  {
+    "id": "precision-recall",
+    "title": "Precision and Recall for Search",
+    "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+    "content": "Precision is the fraction of retrieved items that are relevant. Recall is the fraction of all relevant items that were successfully retrieved. Precision at K evaluates the proportion of the top K retrieved results that are relevant. Recall at K evaluates the proportion of known relevant items appearing in the top K results. These metrics require a labelled evaluation set containing queries and relevance judgements. A retrieval score is not itself a precision or probability score."
+  },
+  {
+    "id": "embeddings",
+    "title": "Sentence Embeddings and Semantic Search",
+    "url": "https://www.sbert.net/",
+    "content": "Sentence embeddings represent sentences or passages as dense numerical vectors. Semantic search compares query and document embeddings to find passages with related meaning, even when they do not share exactly the same words. Embedding quality depends on the selected model, language and domain. Similarity scores are not proof of factual correctness, so retrieved passages should be inspected and evaluated."
+  },
+  {
+    "id": "faiss",
+    "title": "FAISS Vector Similarity Search",
+    "url": "https://github.com/facebookresearch/faiss",
+    "content": "FAISS is a library for efficient similarity search and clustering of dense vectors. It provides indexes that can search for vectors similar to a query vector. An exact flat index compares the query with stored vectors and is a straightforward starting point for a small collection. FAISS is a vector search library, not a complete document database. The application must keep a mapping between vector positions and the original document records."
+  },
+  {
+    "id": "rag",
+    "title": "Retrieval-Augmented Generation",
+    "url": "https://www.pinecone.io/learn/retrieval-augmented-generation/",
+    "content": "Retrieval-augmented generation, often called RAG, combines information retrieval with a language model. A system first retrieves relevant external passages for a user query, then supplies those passages as context to the language model. RAG can help ground answers in a selected knowledge source, but it does not guarantee correctness. Poor retrieval, incomplete documents or unsupported generation can still produce incorrect answers. A reliable system should show sources and abstain when evidence is insufficient."
+  },
+  {
+    "id": "chunking",
+    "title": "Document Chunking",
+    "url": "https://docs.langchain.com/oss/python/integrations/splitters",
+    "content": "Document chunking divides long documents into smaller passages before indexing. Chunk size affects how much context is available during retrieval. Overlap can preserve information that crosses chunk boundaries, but too much overlap can create redundant results. Chunking should be tested against the kinds of questions users ask. Short documents may not need additional chunking."
+  },
+  {
+    "id": "streamlit",
+    "title": "Streamlit Applications",
+    "url": "https://docs.streamlit.io/get-started",
+    "content": "Streamlit is a Python framework for creating interactive data applications. A Streamlit app is commonly run with the streamlit run command followed by the application file. Streamlit reruns the script when users interact with widgets. Caching can avoid repeating expensive data loading or model initialization."
+  },
+  {
+    "id": "docker",
+    "title": "Docker Basics",
+    "url": "https://docs.docker.com/get-started/",
+    "content": "Docker packages an application and its dependencies into a container image. A container is a runnable instance of an image. A Dockerfile describes how to build an image. Containers can make application environments more reproducible across development and deployment machines."
+  },
+  {
+    "id": "testing",
+    "title": "Python Testing with Pytest",
+    "url": "https://docs.pytest.org/en/stable/getting-started.html",
+    "content": "Pytest is a Python testing framework. Tests are commonly written as functions whose names begin with test_. Assertions check whether actual results match expected results. Automated tests help detect regressions when application code changes."
+  },
+  {
+    "id": "ml-evaluation",
+    "title": "Machine Learning Evaluation",
+    "url": "https://scikit-learn.org/stable/model_evaluation.html",
+    "content": "Model evaluation measures how well a model performs on data that was not used to fit it. The choice of metric depends on the task. A test set should represent expected real-world inputs. Evaluation results are estimates and do not guarantee future performance. Evaluation data should be kept separate from data used to tune model settings."
+  },
+  {
+    "id": "python-variables",
+    "title": "Python Variables",
+    "url": "https://docs.python.org/3/tutorial/introduction.html",
+    "content": "Variables are names used to store references to data in Python. A variable is created when a value is assigned using the equals operator. Python is dynamically typed, meaning the type does not need to be declared explicitly. Variable names should be meaningful and follow Python naming conventions."
+  },
+  {
+    "id": "python-data-types",
+    "title": "Python Data Types",
+    "url": "https://docs.python.org/3/library/stdtypes.html",
+    "content": "Python provides built-in data types such as integers, floating-point numbers, strings, booleans, lists, tuples, sets and dictionaries. Each data type represents a different kind of value and supports specific operations. The type() function can be used to inspect the type of an object."
+  },
+  {
+    "id": "python-operators",
+    "title": "Python Operators",
+    "url": "https://docs.python.org/3/library/operator.html",
+    "content": "Operators perform operations on variables and values. Arithmetic operators perform calculations, comparison operators compare values, logical operators combine conditions, and assignment operators update variables. Python also supports membership and identity operators."
+  },
+  {
+    "id": "python-conditional-statements",
+    "title": "Python Conditional Statements",
+    "url": "https://docs.python.org/3/tutorial/controlflow.html",
+    "content": "Conditional statements allow a program to make decisions based on conditions. Python uses if, elif and else statements to execute different blocks of code. Indentation defines the boundaries of these blocks."
+  },
+  {
+    "id": "python-for-loops",
+    "title": "Python For Loops",
+    "url": "https://docs.python.org/3/tutorial/controlflow.html",
+    "content": "A for loop repeatedly executes a block of code for each item in an iterable such as a list, tuple or string. The range() function is commonly used to generate sequences of numbers. Loops reduce repetitive code and support iteration over collections."
+  },
+  {
+    "id": "python-while-loops",
+    "title": "Python While Loops",
+    "url": "https://docs.python.org/3/reference/compound_stmts.html",
+    "content": "A while loop repeatedly executes a block of code as long as its condition remains true. It is useful when the number of repetitions is not known in advance. The condition must eventually become false or the loop may continue indefinitely."
+  },
+  {
+    "id": "python-functions",
+    "title": "Python Functions",
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#defining-functions",
+    "content": "Functions are reusable blocks of code designed to perform specific tasks. Python functions are defined using the def keyword and can accept parameters. The return statement sends a result back to the caller."
+  },
+  {
+    "id": "python-lambda-functions",
+    "title": "Python Lambda Functions",
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#lambda-expressions",
+    "content": "A lambda function is a small anonymous function created using the lambda keyword. It can contain a single expression and returns its result automatically. Lambda functions are often used for short operations with functions such as sorted(), map() and filter()."
+  },
+  {
+    "id": "python-lists",
+    "title": "Python Lists",
+    "url": "https://docs.python.org/3/tutorial/introduction.html#lists",
+    "content": "A list is an ordered and mutable collection that can store multiple values. Lists support indexing, slicing, insertion, deletion and iteration. They can contain elements of different data types and allow duplicate values."
+  },
+  {
+    "id": "python-tuples",
+    "title": "Python Tuples",
+    "url": "https://docs.python.org/3/tutorial/datastructures.html#tuples-and-sequences",
+    "content": "A tuple is an ordered collection that cannot be modified after creation. Tuples support indexing, slicing and iteration. They are useful for representing fixed collections of related values."
+  },
+  {
+    "id": "python-dictionaries",
+    "title": "Python Dictionaries",
+    "url": "https://docs.python.org/3/tutorial/datastructures.html#dictionaries",
+    "content": "A dictionary stores data as key-value pairs. Keys must be hashable and unique within the dictionary, while values can be of different data types. Dictionaries provide efficient access to values using their keys."
+  },
+  {
+    "id": "python-sets",
+    "title": "Python Sets",
+    "url": "https://docs.python.org/3/tutorial/datastructures.html#sets",
+    "content": "A set is an unordered collection of unique elements. Sets automatically remove duplicate values and support operations such as union, intersection and difference. They are useful for membership testing and removing duplicates."
+  },
+  {
+    "id": "python-string-methods",
+    "title": "Python String Methods",
+    "url": "https://docs.python.org/3/library/stdtypes.html#string-methods",
+    "content": "Strings are immutable sequences of Unicode characters. Python provides methods such as lower(), upper(), strip(), replace(), split() and join() for processing text. Since strings are immutable, these methods generally return new strings instead of modifying the original."
+  },
+  {
+    "id": "python-list-comprehensions",
+    "title": "Python List Comprehension",
+    "url": "https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions",
+    "content": "List comprehension provides a concise way to create lists from existing iterables. It can include an expression, a loop and an optional condition. It often makes simple list transformations shorter and easier to read."
+  },
+  {
+    "id": "python-exception-handling",
+    "title": "Python Exception Handling",
+    "url": "https://docs.python.org/3/tutorial/errors.html",
+    "content": "Exception handling allows programs to respond to runtime errors without terminating unexpectedly. Python uses try and except blocks to catch exceptions. The else block runs when no exception occurs, while finally executes whether an exception occurs or not."
+  },
+  {
+    "id": "python-file-handling",
+    "title": "Python File Handling",
+    "url": "https://docs.python.org/3/tutorial/inputoutput.html#reading-and-writing-files",
+    "content": "File handling allows Python programs to read and write information stored in files. The open() function opens a file using modes such as read, write and append. The with statement is recommended because it automatically closes the file after the operation."
+  },
+  {
+    "id": "python-modules",
+    "title": "Python Modules",
+    "url": "https://docs.python.org/3/tutorial/modules.html",
+    "content": "A module is a Python file containing reusable functions, classes and variables. Modules can be included in another program using import statements. They help organize code and avoid unnecessary duplication."
+  },
+  {
+    "id": "python-packages",
+    "title": "Python Packages",
+    "url": "https://packaging.python.org/en/latest/tutorials/packaging-projects/",
+    "content": "A Python package organizes related modules into a structured directory. Packages make larger applications easier to maintain and distribute. They can be installed from package repositories or developed locally."
+  },
+  {
+    "id": "python-oop",
+    "title": "Python Object-Oriented Programming",
+    "url": "https://docs.python.org/3/tutorial/classes.html",
+    "content": "Object-oriented programming organizes software around classes and objects. A class defines attributes and methods, while an object is an instance of that class. OOP supports encapsulation, inheritance and polymorphism."
+  },
+  {
+    "id": "python-constructors",
+    "title": "Python Constructors",
+    "url": "https://docs.python.org/3/tutorial/classes.html",
+    "content": "A constructor-like initialization method in Python is commonly implemented using __init__(). It is automatically called when a new object is created. It initializes the object's attributes using values supplied during object creation."
+  },
+  {
+    "id": "python-inheritance",
+    "title": "Python Inheritance",
+    "url": "https://docs.python.org/3/tutorial/classes.html#inheritance",
+    "content": "Inheritance allows a class to reuse and extend the functionality of another class. The existing class is called the parent or base class, while the new class is called the child or derived class. Python supports single and multiple inheritance."
+  },
+  {
+    "id": "python-polymorphism",
+    "title": "Python Polymorphism",
+    "url": "https://docs.python.org/3/tutorial/classes.html",
+    "content": "Polymorphism allows different objects to respond to the same operation in different ways. In Python, different classes can implement methods with the same name but different behaviour. This supports flexible and reusable program design."
+  },
+  {
+    "id": "python-encapsulation",
+    "title": "Python Encapsulation",
+    "url": "https://docs.python.org/3/tutorial/classes.html",
+    "content": "Encapsulation is the practice of combining data and related methods within a class while controlling how internal details are accessed. Python uses naming conventions and mechanisms such as name mangling to manage attribute visibility. Encapsulation helps maintain organized and manageable code."
+  },
+  {
+    "id": "python-iterators",
+    "title": "Python Iterators",
+    "url": "https://docs.python.org/3/library/stdtypes.html#iterator-types",
+    "content": "An iterator is an object that produces values one at a time when requested. Python iterators implement __iter__() and __next__() methods. They are used by loops and other operations that process sequences of values."
+  },
+  {
+    "id": "python-generators",
+    "title": "Python Generators",
+    "url": "https://docs.python.org/3/tutorial/classes.html#generators",
+    "content": "Generators produce values one at a time instead of storing an entire sequence in memory. They are commonly created using functions containing the yield keyword. Generators are useful for processing large datasets and streams of information."
+  },
+  {
+    "id": "python-decorators",
+    "title": "Python Decorators",
+    "url": "https://docs.python.org/3/glossary.html#term-decorator",
+    "content": "A decorator is a callable that takes another function or class and extends or modifies its behaviour. Decorators are commonly applied using the @ syntax. They are used for logging, authentication, timing and reusable function behaviour."
+  },
+  {
+    "id": "python-virtual-environments",
+    "title": "Python Virtual Environments",
+    "url": "https://docs.python.org/3/library/venv.html",
+    "content": "A virtual environment creates an isolated Python environment for a project. It allows different projects to use different package versions without interfering with each other. The venv module is commonly used to create virtual environments."
+  },
+  {
+    "id": "python-pip",
+    "title": "Python Package Management with pip",
+    "url": "https://pip.pypa.io/en/stable/",
+    "content": "pip is a package installer used to install and manage Python libraries. It can install packages from the Python Package Index and other supported sources. A requirements file can record project dependencies for easier environment setup."
+  },
+  {
+    "id": "python-json",
+    "title": "Python JSON Handling",
+    "url": "https://docs.python.org/3/library/json.html",
+    "content": "JSON is a lightweight text format used to exchange structured data. Python's json module provides dumps() and loads() for converting Python objects to JSON strings and JSON strings back to Python objects. The dump() and load() functions work directly with files."
+  },
+  {
+    "id": "python-regular-expressions",
+    "title": "Python Regular Expressions",
+    "url": "https://docs.python.org/3/library/re.html",
+    "content": "Regular expressions are patterns used to search, match and manipulate text. Python provides the re module for pattern matching and replacement. They are useful for validating formats, extracting information and cleaning text."
+  },
+  {
+    "id": "python-map",
+    "title": "Python Map Function",
+    "url": "https://docs.python.org/3/library/functions.html#map",
+    "content": "The map() function applies a specified function to every item in an iterable. It returns an iterator containing the transformed results. It is commonly used for applying the same operation to multiple values."
+  },
+  {
+    "id": "python-filter",
+    "title": "Python Filter Function",
+    "url": "https://docs.python.org/3/library/functions.html#filter",
+    "content": "The filter() function selects elements from an iterable based on a condition. It returns an iterator containing only the elements for which the condition evaluates to true. It is useful for filtering collections without writing an explicit loop."
+  },
+  {
+    "id": "python-sorting",
+    "title": "Python Sorting",
+    "url": "https://docs.python.org/3/howto/sorting.html",
+    "content": "Python provides sorted() and list.sort() for ordering collections. sorted() creates a new sorted list, while list.sort() modifies the existing list. Both support reverse ordering and custom sorting using a key function."
+  },
+  {
+    "id": "python-copy",
+    "title": "Python Shallow and Deep Copy",
+    "url": "https://docs.python.org/3/library/copy.html",
+    "content": "A shallow copy creates a new container but keeps references to the objects inside it. A deep copy recursively copies nested objects as well. Python provides the copy module with copy() and deepcopy() functions."
+  },
+  {
+    "id": "python-memory-management",
+    "title": "Python Memory Management",
+    "url": "https://docs.python.org/3/c-api/memory.html",
+    "content": "Python manages memory automatically for objects created during program execution. In CPython, reference counting is used alongside a cyclic garbage collector to reclaim certain unused objects. Developers should still manage resources such as files and network connections carefully."
+  },
+  {
+    "id": "python-multithreading",
+    "title": "Python Multithreading",
+    "url": "https://docs.python.org/3/library/threading.html",
+    "content": "Multithreading allows multiple threads to execute within the same process. Threads share the process memory and are useful for tasks involving waiting, such as network and file operations. Synchronization mechanisms such as locks help prevent unsafe simultaneous access to shared data."
+  },
+  {
+    "id": "python-multiprocessing",
+    "title": "Python Multiprocessing",
+    "url": "https://docs.python.org/3/library/multiprocessing.html",
+    "content": "Multiprocessing uses separate processes to execute tasks independently. Each process has its own memory space and can use multiple CPU cores. It is useful for CPU-intensive work, although communication and process creation introduce overhead."
+  },
+  {
+    "id": "python-asynchronous-programming",
+    "title": "Python Asynchronous Programming",
+    "url": "https://docs.python.org/3/library/asyncio.html",
+    "content": "Asynchronous programming allows a program to handle operations that may take time without blocking the entire execution flow. Python uses async and await syntax with the asyncio library. It is particularly useful for applications handling many network or input-output operations."
+  },
+  {
+    "id": "python-type-hints",
+    "title": "Python Type Hints",
+    "url": "https://docs.python.org/3/library/typing.html",
+    "content": "Type hints describe the expected types of function parameters, return values and variables. They improve code readability and help static analysis tools identify potential type-related mistakes. Python generally does not enforce type hints at runtime."
+  },
+  {
+    "id": "python-dataclasses",
+    "title": "Python Dataclasses",
+    "url": "https://docs.python.org/3/library/dataclasses.html",
+    "content": "Dataclasses simplify the creation of classes mainly used to store data. The @dataclass decorator can automatically generate methods such as __init__() and __repr__(). They reduce repetitive code when defining structured data objects."
+  },
+  {
+    "id": "python-logging",
+    "title": "Python Logging",
+    "url": "https://docs.python.org/3/library/logging.html",
+    "content": "Logging records events that occur while a program runs. Python's logging module supports different severity levels such as DEBUG, INFO, WARNING, ERROR and CRITICAL. Logs help developers monitor applications and investigate errors."
+  },
+  {
+    "id": "python-unit-testing",
+    "title": "Python Unit Testing",
+    "url": "https://docs.python.org/3/library/unittest.html",
+    "content": "Unit testing checks individual parts of a program independently. Python's unittest framework provides test cases, assertions and test suites. Unit tests help detect defects early and make code changes safer."
+  },
+  {
+    "id": "python-assertions",
+    "title": "Python Assertions",
+    "url": "https://docs.python.org/3/reference/simple_stmts.html#the-assert-statement",
+    "content": "An assertion checks whether a condition is true during program execution. If the condition is false, Python raises an AssertionError. Assertions are useful for checking internal assumptions during development, but they should not replace validation of untrusted user input."
+  },
+  {
+    "id": "python-context-managers",
+    "title": "Python Context Managers",
+    "url": "https://docs.python.org/3/library/contextlib.html",
+    "content": "A context manager manages the setup and cleanup of resources. It is commonly used with the with statement to ensure that resources are released even when an error occurs. Files and database connections are common examples of resources managed this way."
+  },
+  {
+    "id": "python-environment-variables",
+    "title": "Python Environment Variables",
+    "url": "https://docs.python.org/3/library/os.html",
+    "content": "Environment variables store configuration values outside the application source code. Python can access them through the os.environ mapping or os.getenv(). They are commonly used for configuration such as API keys, database URLs and deployment settings."
+  },
+  {
+    "id": "python-command-line-arguments",
+    "title": "Python Command Line Arguments",
+    "url": "https://docs.python.org/3/library/argparse.html",
+    "content": "Command-line arguments allow users to provide inputs when starting a Python program. The argparse module helps define and validate arguments, options and help messages. It is useful for building command-line applications."
+  },
+  {
+    "id": "python-datetime",
+    "title": "Python Date and Time",
+    "url": "https://docs.python.org/3/library/datetime.html",
+    "content": "Python's datetime module provides classes for working with dates, times, time differences and time zones. It supports formatting and parsing date-time values. Correct time-zone handling is important when applications work across different regions."
+  },
+  {
+    "id": "python-collections",
+    "title": "Python Collections Module",
+    "url": "https://docs.python.org/3/library/collections.html",
+    "content": "The collections module provides specialized container data types. Important examples include Counter for counting elements, defaultdict for default values, deque for efficient operations at both ends and namedtuple for structured tuple-like records."
+  },
+  {
+    "id": "python-enum",
+    "title": "Python Enum",
+    "url": "https://docs.python.org/3/library/enum.html",
+    "content": "An enumeration defines a collection of named constant values. Python's enum module provides Enum and related classes for representing fixed sets of choices. Enums make code clearer when a variable should have one value from a predefined group."
+  },
+  {
+    "id": "python-pickle",
+    "title": "Python Pickle Serialization",
+    "url": "https://docs.python.org/3/library/pickle.html",
+    "content": "Pickle is a Python serialization format used to convert Python objects into byte streams and restore them later. The pickle module provides dump(), load(), dumps() and loads(). Pickle files should only be loaded from trusted sources because unpickling can execute malicious code."
+  },
+  {
+    "id": "machine-learning-basics",
+    "title": "Introduction to Machine Learning",
+    "url": "https://www.ibm.com/think/topics/machine-learning",
+    "content": "Machine Learning is a branch of artificial intelligence that enables computers to learn patterns from data and make predictions or decisions without being explicitly programmed for every task. ML algorithms improve their performance by learning from examples and experience."
+  },
+  {
+    "id": "machine-learning-workflow",
+    "title": "Machine Learning Workflow",
+    "url": "https://scikit-learn.org/stable/getting_started.html",
+    "content": "A typical machine learning workflow includes collecting data, cleaning data, selecting features, splitting data into training and testing sets, choosing an algorithm, training the model, evaluating performance and making predictions."
+  },
+  {
+    "id": "supervised-learning",
+    "title": "Supervised Learning",
+    "url": "https://scikit-learn.org/stable/supervised_learning.html",
+    "content": "Supervised learning is a machine learning approach in which a model learns from labeled training data. Each training example contains input features and a known output. The model learns their relationship to predict outputs for new data."
+  },
+  {
+    "id": "unsupervised-learning",
+    "title": "Unsupervised Learning",
+    "url": "https://scikit-learn.org/stable/unsupervised_learning.html",
+    "content": "Unsupervised learning uses data without predefined labels. The algorithm identifies hidden patterns, similarities, groups or structures in the data. Clustering and dimensionality reduction are common unsupervised learning techniques."
+  },
+  {
+    "id": "reinforcement-learning",
+    "title": "Reinforcement Learning",
+    "url": "https://www.ibm.com/think/topics/reinforcement-learning",
+    "content": "Reinforcement learning is a machine learning approach in which an agent learns by interacting with an environment. It receives rewards or penalties for its actions and tries to learn a strategy that maximizes cumulative reward."
+  },
+  {
+    "id": "classification-machine-learning",
+    "title": "Classification in Machine Learning",
+    "url": "https://scikit-learn.org/stable/supervised_learning.html",
+    "content": "Classification is a supervised learning task used to predict discrete categories or class labels. Examples include classifying emails as spam or not spam, identifying handwritten digits and predicting whether a transaction is fraudulent."
+  },
+  {
+    "id": "regression-machine-learning",
+    "title": "Regression in Machine Learning",
+    "url": "https://scikit-learn.org/stable/supervised_learning.html",
+    "content": "Regression is a supervised learning technique used to predict continuous numerical values. Examples include predicting house prices, temperature, sales revenue and salary based on input features."
+  },
+  {
+    "id": "training-data",
+    "title": "Training Data",
+    "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+    "content": "Training data is the portion of a dataset used by a machine learning algorithm to learn patterns and relationships. The model adjusts its internal parameters using this data to reduce prediction errors."
+  },
+  {
+    "id": "testing-data",
+    "title": "Testing Data",
+    "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+    "content": "Testing data is a separate portion of a dataset used to evaluate a trained machine learning model. It helps estimate how accurately the model performs on previously unseen examples."
+  },
+  {
+    "id": "validation-data",
+    "title": "Validation Data",
+    "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+    "content": "Validation data is used during model development to compare models, tune hyperparameters and select suitable configurations. It is separate from the training data and should not replace the final independent test set."
+  },
+  {
+    "id": "linear-regression",
+    "title": "Linear Regression",
+    "url": "https://scikit-learn.org/stable/modules/linear_model.html",
+    "content": "Linear regression is a supervised learning algorithm that models the relationship between input variables and a continuous output using a linear equation. It estimates coefficients that best fit the training data, commonly by minimizing squared errors."
+  },
+  {
+    "id": "logistic-regression",
+    "title": "Logistic Regression",
+    "url": "https://scikit-learn.org/stable/modules/linear_model.html",
+    "content": "Logistic regression is a supervised learning algorithm commonly used for classification. It estimates the probability of a class using a logistic function and can classify observations using a decision threshold."
+  },
+  {
+    "id": "decision-tree",
+    "title": "Decision Tree",
+    "url": "https://scikit-learn.org/stable/modules/tree.html",
+    "content": "A decision tree is a machine learning algorithm that makes predictions through a sequence of feature-based decisions. It divides data into branches and produces an output at a leaf node. Decision trees can be used for classification and regression."
+  },
+  {
+    "id": "random-forest",
+    "title": "Random Forest",
+    "url": "https://scikit-learn.org/stable/modules/ensemble.html#forest",
+    "content": "Random Forest is an ensemble learning algorithm that combines predictions from multiple decision trees. It uses different samples and feature subsets to build trees, helping improve predictive performance and reduce overfitting compared with a single decision tree."
+  },
+  {
+    "id": "support-vector-machine",
+    "title": "Support Vector Machine",
+    "url": "https://scikit-learn.org/stable/modules/svm.html",
+    "content": "Support Vector Machine is a supervised learning algorithm used for classification and regression. It identifies a decision boundary that separates classes with the largest possible margin. Kernel functions can help it model nonlinear relationships."
+  },
+  {
+    "id": "knn-algorithm",
+    "title": "K-Nearest Neighbors",
+    "url": "https://scikit-learn.org/stable/modules/neighbors.html",
+    "content": "K-Nearest Neighbors is a supervised learning algorithm that predicts an observation using the labels or values of its closest training examples. The number of neighbors and the distance metric influence its predictions."
+  },
+  {
+    "id": "naive-bayes",
+    "title": "Naive Bayes Algorithm",
+    "url": "https://scikit-learn.org/stable/modules/naive_bayes.html",
+    "content": "Naive Bayes is a family of probabilistic classification algorithms based on Bayes' theorem. It assumes that features are conditionally independent given the class. It is commonly used in text classification and spam detection."
+  },
+  {
+    "id": "k-means-clustering",
+    "title": "K-Means Clustering",
+    "url": "https://scikit-learn.org/stable/modules/clustering.html#k-means",
+    "content": "K-Means is an unsupervised clustering algorithm that divides data into a specified number of clusters. It assigns observations to the nearest cluster centroid and repeatedly updates the centroids until the assignments stabilize or a stopping condition is reached."
+  },
+  {
+    "id": "hierarchical-clustering",
+    "title": "Hierarchical Clustering",
+    "url": "https://scikit-learn.org/stable/modules/clustering.html",
+    "content": "Hierarchical clustering groups data into a hierarchy of clusters. Agglomerative clustering starts with individual observations and repeatedly merges similar groups. The resulting hierarchy can be represented using a dendrogram."
+  },
+  {
+    "id": "dbscan-clustering",
+    "title": "DBSCAN Clustering",
+    "url": "https://scikit-learn.org/stable/modules/clustering.html#dbscan",
+    "content": "DBSCAN is a density-based clustering algorithm that groups closely packed observations and identifies isolated observations as noise. It does not require the number of clusters to be specified in advance."
+  },
+  {
+    "id": "gradient-descent",
+    "title": "Gradient Descent",
+    "url": "https://developers.google.com/machine-learning/crash-course",
+    "content": "Gradient descent is an optimization algorithm used to minimize a model's loss function. It calculates the gradient of the loss and updates model parameters in the opposite direction. The learning rate controls the size of each update."
+  },
+  {
+    "id": "loss-function",
+    "title": "Loss Function",
+    "url": "https://developers.google.com/machine-learning/crash-course",
+    "content": "A loss function measures how far a machine learning model's predictions are from the actual target values. During training, optimization algorithms attempt to minimize this loss to improve model performance."
+  },
+  {
+    "id": "cost-function",
+    "title": "Cost Function",
+    "url": "https://developers.google.com/machine-learning/crash-course",
+    "content": "A cost function represents the overall error of a model across a dataset or a collection of training examples. It provides an objective that an optimization algorithm attempts to minimize during model training."
+  },
+  {
+    "id": "overfitting",
+    "title": "Overfitting in Machine Learning",
+    "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+    "content": "Overfitting occurs when a model learns the training data too closely, including noise and unimportant details. It may achieve high training accuracy but perform poorly on unseen data. Regularization, cross-validation and simpler models can help reduce overfitting."
+  },
+  {
+    "id": "underfitting",
+    "title": "Underfitting in Machine Learning",
+    "url": "https://scikit-learn.org/stable/modules/learning_curve.html",
+    "content": "Underfitting occurs when a model is too simple to capture the important patterns in the training data. It usually performs poorly on both training and testing data. Increasing model complexity or improving features may help."
+  },
+  {
+    "id": "bias-variance-tradeoff",
+    "title": "Bias-Variance Tradeoff",
+    "url": "https://scikit-learn.org/stable/modules/learning_curve.html",
+    "content": "The bias-variance tradeoff describes the balance between errors caused by overly simple assumptions and errors caused by sensitivity to training data. High bias can lead to underfitting, while high variance can lead to overfitting."
+  },
+  {
+    "id": "regularization-machine-learning",
+    "title": "Regularization in Machine Learning",
+    "url": "https://scikit-learn.org/stable/modules/linear_model.html",
+    "content": "Regularization adds a penalty to a model's objective function to discourage unnecessarily complex parameter values. It can reduce overfitting and improve generalization. L1 and L2 are common regularization techniques."
+  },
+  {
+    "id": "l1-regularization",
+    "title": "L1 Regularization",
+    "url": "https://scikit-learn.org/stable/modules/linear_model.html",
+    "content": "L1 regularization adds the absolute values of model coefficients to the loss function as a penalty. It can force some coefficients to become exactly zero, making it useful for feature selection and producing sparse models."
+  },
+  {
+    "id": "l2-regularization",
+    "title": "L2 Regularization",
+    "url": "https://scikit-learn.org/stable/modules/linear_model.html",
+    "content": "L2 regularization adds the squared values of model coefficients to the loss function as a penalty. It discourages excessively large coefficients and can improve model stability and generalization."
+  },
+  {
+    "id": "feature-engineering",
+    "title": "Feature Engineering",
+    "url": "https://scikit-learn.org/stable/modules/preprocessing.html",
+    "content": "Feature engineering is the process of creating, transforming or selecting input variables to help a machine learning model learn useful patterns. Examples include extracting date components, combining variables and converting categorical values into numerical representations."
+  },
+  {
+    "id": "feature-selection",
+    "title": "Feature Selection",
+    "url": "https://scikit-learn.org/stable/modules/feature_selection.html",
+    "content": "Feature selection identifies the most useful input variables for a machine learning model. Removing irrelevant or redundant features can reduce complexity, improve training efficiency and sometimes improve predictive performance."
+  },
+  {
+    "id": "feature-scaling",
+    "title": "Feature Scaling",
+    "url": "https://scikit-learn.org/stable/modules/preprocessing.html",
+    "content": "Feature scaling transforms numerical features to comparable ranges. Standardization and normalization are common methods. Scaling is particularly important for algorithms that depend on distances or gradient-based optimization."
+  },
+  {
+    "id": "standardization",
+    "title": "Standardization in Machine Learning",
+    "url": "https://scikit-learn.org/stable/modules/preprocessing.html",
+    "content": "Standardization transforms a numerical feature by subtracting its mean and dividing by its standard deviation. The resulting feature typically has a mean of zero and a standard deviation of one, which can help many machine learning algorithms."
+  },
+  {
+    "id": "normalization",
+    "title": "Normalization in Machine Learning",
+    "url": "https://scikit-learn.org/stable/modules/preprocessing.html",
+    "content": "Normalization scales numerical values to a specified range, commonly between zero and one. Min-max scaling is a popular technique. It can be useful when features have different numerical ranges."
+  },
+  {
+    "id": "categorical-encoding",
+    "title": "Categorical Encoding",
+    "url": "https://scikit-learn.org/stable/modules/preprocessing.html#encoding-categorical-features",
+    "content": "Categorical encoding converts non-numerical categories into numerical representations that machine learning algorithms can process. One-hot encoding and ordinal encoding are common techniques, and the appropriate method depends on the meaning of the categories."
+  },
+  {
+    "id": "one-hot-encoding",
+    "title": "One-Hot Encoding",
+    "url": "https://scikit-learn.org/stable/modules/preprocessing.html#encoding-categorical-features",
+    "content": "One-hot encoding represents each category using a separate binary feature. A value of one indicates the presence of a category, while zero indicates its absence. It is useful for representing nominal categories without implying an order."
+  },
+  {
+    "id": "missing-value-imputation",
+    "title": "Missing Value Imputation",
+    "url": "https://scikit-learn.org/stable/modules/impute.html",
+    "content": "Missing value imputation replaces unavailable data values using a chosen strategy. Common approaches include filling missing numerical values with the mean or median and categorical values with the most frequent category."
+  },
+  {
+    "id": "cross-validation",
+    "title": "Cross-Validation",
+    "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+    "content": "Cross-validation evaluates a machine learning model by dividing the available data into multiple training and validation subsets. In k-fold cross-validation, the dataset is divided into k parts, and each part is used for validation once."
+  },
+  {
+    "id": "k-fold-cross-validation",
+    "title": "K-Fold Cross-Validation",
+    "url": "https://scikit-learn.org/stable/modules/cross_validation.html#k-fold",
+    "content": "K-fold cross-validation divides a dataset into k approximately equal folds. The model is trained on k minus one folds and evaluated on the remaining fold. This process is repeated until every fold has served as the validation set."
+  },
+  {
+    "id": "confusion-matrix",
+    "title": "Confusion Matrix",
+    "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+    "content": "A confusion matrix summarizes classification predictions by comparing actual and predicted class labels. In binary classification, it contains true positives, true negatives, false positives and false negatives."
+  },
+  {
+    "id": "accuracy-score",
+    "title": "Accuracy in Machine Learning",
+    "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+    "content": "Accuracy is the proportion of correctly predicted observations among all evaluated observations. It is calculated by dividing the number of correct predictions by the total number of predictions. Accuracy can be misleading when classes are highly imbalanced."
+  },
+  {
+    "id": "precision-metric",
+    "title": "Precision in Machine Learning",
+    "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+    "content": "Precision measures how many observations predicted as positive are actually positive. It is calculated as true positives divided by the sum of true positives and false positives. High precision means fewer false positive predictions."
+  },
+  {
+    "id": "recall-metric",
+    "title": "Recall in Machine Learning",
+    "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+    "content": "Recall measures how many actual positive observations are correctly identified by a model. It is calculated as true positives divided by the sum of true positives and false negatives. High recall means fewer positive cases are missed."
+  },
+  {
+    "id": "f1-score",
+    "title": "F1 Score",
+    "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+    "content": "The F1 score is the harmonic mean of precision and recall. It combines both metrics into a single value and is useful when a balance between false positives and false negatives is important."
+  },
+  {
+    "id": "roc-auc",
+    "title": "ROC Curve and AUC",
+    "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+    "content": "The Receiver Operating Characteristic curve plots the true positive rate against the false positive rate at different classification thresholds. The Area Under the Curve summarizes the model's ability to distinguish between classes, with higher values generally indicating better discrimination."
+  },
+  {
+    "id": "hyperparameter-tuning",
+    "title": "Hyperparameter Tuning",
+    "url": "https://scikit-learn.org/stable/modules/grid_search.html",
+    "content": "Hyperparameter tuning is the process of finding suitable settings that control how a machine learning algorithm learns. Examples include tree depth, number of neighbors and learning rate. Grid search and randomized search are common tuning methods."
+  },
+  {
+    "id": "grid-search",
+    "title": "Grid Search",
+    "url": "https://scikit-learn.org/stable/modules/grid_search.html",
+    "content": "Grid search evaluates combinations of specified hyperparameter values using cross-validation or another evaluation strategy. It helps identify a promising model configuration, although large search spaces can require significant computation."
+  },
+  {
+    "id": "randomized-search",
+    "title": "Randomized Search",
+    "url": "https://scikit-learn.org/stable/modules/grid_search.html#randomized-parameter-optimization",
+    "content": "Randomized search samples a fixed number of hyperparameter combinations from specified distributions or lists. Unlike exhaustive grid search, it does not evaluate every combination and can be more efficient for large search spaces."
+  },
+  {
+    "id": "ensemble-learning",
+    "title": "Ensemble Learning",
+    "url": "https://scikit-learn.org/stable/modules/ensemble.html",
+    "content": "Ensemble learning combines predictions from multiple models to produce a final prediction. Techniques such as bagging, boosting and stacking can improve predictive performance by combining different learning approaches."
+  },
+  {
+    "id": "bagging-machine-learning",
+    "title": "Bagging in Machine Learning",
+    "url": "https://scikit-learn.org/stable/modules/ensemble.html",
+    "content": "Bagging, or bootstrap aggregating, trains multiple models on different bootstrap samples of the training data and combines their predictions. It can reduce prediction variance and improve stability. Random Forest is a common example."
+  },
+  {
+    "id": "boosting-machine-learning",
+    "title": "Boosting in Machine Learning",
+    "url": "https://scikit-learn.org/stable/modules/ensemble.html",
+    "content": "Boosting is an ensemble technique that trains models sequentially, with later models focusing on errors made by earlier ones. Algorithms such as AdaBoost and gradient boosting combine weak learners to build a stronger predictive model."
+  },
+  {
+    "id": "machine-learning-pipeline",
+    "title": "Machine Learning Pipeline",
+    "url": "https://scikit-learn.org/stable/modules/compose.html",
+    "content": "A machine learning pipeline connects preprocessing steps and a model into a single workflow. It helps ensure that transformations are applied consistently during training and prediction and reduces the risk of data leakage."
+  }
+]
